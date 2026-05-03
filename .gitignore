@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Model files (very large)
+*.pt
+*.h5
+
+# OS files
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/
